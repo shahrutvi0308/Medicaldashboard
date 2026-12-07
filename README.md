@@ -41,7 +41,7 @@ Built on a single unified healthcare table covering **15 fields**:
 1. Download or clone this repository:
 
    ```
-   git clone https://github.com/<your-username>/<your-repo-name>.git
+   git clone https://github.com/shahrutvi0308/Medicaldashboard.git
    
    ```
 
@@ -51,6 +51,6 @@ Built on a single unified healthcare table covering **15 fields**:
 
 ## Author & License
 
-* **Author**: `[Your Name]` — [GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-profile)
+* **Author**: `Rutvi shah` — [GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-profile)
 
 * **License**: [MIT](https://www.google.com/search?q=LICENSE)
